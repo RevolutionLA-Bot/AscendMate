@@ -36,6 +36,6 @@
 
 ## 相关
 
-- [算子开发全景](https://revolutionla.github.io/AscendMate/ops/)
-- [精度调试](https://revolutionla.github.io/AscendMate/tools/precision-debug)
-- [性能调优（Profiling）](https://revolutionla.github.io/AscendMate/tools/profiling)
+- [算子开发全景](../ops/)
+- [精度调试](precision-debug)
+- [性能调优（Profiling）](profiling)

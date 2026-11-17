@@ -195,12 +195,12 @@ bash examples/mcore/qwen25/pretrain_qwen25_7b_32k_ptd.sh
 
 - 数据预处理出错 / Torch extensions 编译卡住 → 查仓库 `docs/faq/`。
 - `Gloo 建链失败` → 配置 HCCL 替代，见仓库 `hccl-replace-gloo` 特性。
-- 训练遇精度/性能问题 → [性能与精度问题](https://revolutionla.github.io/AscendMate/faq/perf-precision-issues)
+- 训练遇精度/性能问题 → [性能与精度问题](../faq/perf-precision-issues)
 
 ## 相关
 
-- 微调不走大规模预训练？→ [LLaMA-Factory 微调实操](https://revolutionla.github.io/AscendMate/training/llama-factory)
-- [训练全景](https://revolutionla.github.io/AscendMate/training/)
+- 微调不走大规模预训练？→ [LLaMA-Factory 微调实操](llama-factory)
+- [训练全景](./)
 
 > [!NOTE]
 > MindSpeed 与 Megatron-LM 等第三方开源软件相互依存，第三方问题修复依赖上游社区；详见仓库安全声明。

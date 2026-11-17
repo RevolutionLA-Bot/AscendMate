@@ -49,7 +49,7 @@
 
 ## 五、使用建议
 
-- **寻求帮助**：优先查 [业务问题 FAQ](https://revolutionla.github.io/AscendMate/faq/)，再到对应开源项目的 GitHub/GitCode **Issues** 提交。
+- **寻求帮助**：优先查 [业务问题 FAQ](../faq/)，再到对应开源项目的 GitHub/GitCode **Issues** 提交。
 - **参会交流**：vLLM-Ascend 等社区有**周例会**，关注其 README 中的会议链接。
 - **获取最新**：刷昇腾社区官网「动态新闻」与公众号。
 

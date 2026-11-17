@@ -313,7 +313,7 @@ MindSpore：原生支持昇腾 → 性能最优，但需要学习新 API
   运行简单 PyTorch 代码 → 能在 NPU 上计算
 ```
 
-详细的环境搭建步骤请参考：[环境搭建指南 →](https://revolutionla.github.io/AscendMate/setup/)
+详细的环境搭建步骤请参考：[环境搭建指南 →](../setup/)
 
 ::: tip 💡 快速验证环境
 ```python
@@ -345,7 +345,7 @@ print(f"NPU 矩阵乘法结果:\n{z}")
 路径A：使用 MindIE（推荐）
   MindIE 是昇腾原生推理引擎，性能最优
   支持主流大模型（Qwen、LLaMA、DeepSeek 等）
-  → 详见 [推理部署文档](https://revolutionla.github.io/AscendMate/inference/)
+  → 详见 [推理部署文档](../inference/)
 
 路径B：使用 PyTorch + transformers
   更灵活，适合开发调试
@@ -387,7 +387,7 @@ response = tokenizer.decode(outputs[0], skip_special_tokens=True)
 print(response)
 ```
 
-详细推理部署步骤请参考：[推理部署指南 →](https://revolutionla.github.io/AscendMate/inference/)
+详细推理部署步骤请参考：[推理部署指南 →](../inference/)
 
 ---
 
@@ -443,7 +443,7 @@ llamafactory-cli train \
   --fp16 True
 ```
 
-详细微调步骤请参考：[LLaMA-Factory 微调指南 →](https://revolutionla.github.io/AscendMate/training/llama-factory)
+详细微调步骤请参考：[LLaMA-Factory 微调指南 →](../training/llama-factory)
 
 ::: tip 💡 微调方法选择
 | 方法 | 显存需求 | 训练速度 | 效果 | 适用场景 |
@@ -495,7 +495,7 @@ msprof --application="python inference.py" --output=./prof_data
 # - 使用连续批处理（Continuous Batching）
 ```
 
-详细性能调优步骤请参考：[性能调优工具 →](https://revolutionla.github.io/AscendMate/tools/)
+详细性能调优步骤请参考：[性能调优工具 →](../tools/)
 
 #### 调优检查清单
 

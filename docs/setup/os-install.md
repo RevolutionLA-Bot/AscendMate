@@ -74,8 +74,8 @@ free -h
 后续要装 CANN、torch_npu 等，需要能访问软件源或已有离线包。建议提前确认：
 
 - 是否能访问昇腾下载站、pip 源、conda 源。
-- 若在隔离内网，需提前**离线下载**好所有依赖包（见 [Docker 镜像与离线部署](https://revolutionla.github.io/AscendMate/setup/docker-offline)）。
+- 若在隔离内网，需提前**离线下载**好所有依赖包（见 [Docker 镜像与离线部署](docker-offline)）。
 
 ## 验证
 
-系统能正常引导、网络通、架构正确 → 进入 [03 固件与驱动安装](https://revolutionla.github.io/AscendMate/setup/firmware-driver)。
+系统能正常引导、网络通、架构正确 → 进入 [03 固件与驱动安装](firmware-driver)。

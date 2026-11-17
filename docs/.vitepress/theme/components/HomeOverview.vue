@@ -93,7 +93,7 @@
           </div>
           <div class="am-skill-actions">
             <a class="am-btn primary" :href="b('/skill/')">了解 & 安装 Skill →</a>
-            <a class="am-btn ghost" href="https://github.com/RevolutionLA/ascend-assistant">访问独立仓库</a>
+            <a class="am-btn ghost" href="https://gitcode.com/LLLAAAAA/ascend-assistant">访问独立仓库</a>
           </div>
         </div>
       </div>

@@ -39,13 +39,16 @@ const sidebarGuide = [
   },
 ]
 
-// 部署基础路径：GitHub Pages 子路径部署(如 /ascendmate/)时通过环境变量 VITE_BASE 注入
-// 本地开发 / 自定义域名根路径时留空即可
+// 部署基础路径：子路径部署（如 /AscendMate/）时通过环境变量 VITE_BASE 注入
+// 本地开发 / 根路径 / 自定义域名时留空即可
 const base = process.env.VITE_BASE || '/'
 
-// GitHub 仓库地址
-const repo = process.env.ASCENDMATE_GITHUB || 'https://github.com/RevolutionLA/AscendMate'
-const editPrefix = `${repo.replace(/\/+$/, '')}/edit/master/docs/`
+// 仓库地址。默认指向 GitCode 主仓；镜像/自托管部署时可用 ASCENDMATE_REPO 覆盖。
+// 注意：这里只接受「能直接打开」的仓库主页地址，不要再指回已注销的 GitHub 账号。
+const repo = process.env.ASCENDMATE_REPO || 'https://gitcode.com/LLLAAAAA/AscendMate'
+// GitCode 的网页编辑路由不在文档里公开约定，实测 SPA 对任意路径都返回 200、
+// 无法离线校验，因此这里不猜 edit 路由，改为「查看本页源码」——blob 路由是确定存在的。
+const sourcePrefix = `${repo.replace(/\/+$/, '')}/blob/master/docs/`
 
 export default defineConfig({
   title: '昇腾之家',
@@ -59,9 +62,6 @@ export default defineConfig({
   },
   head: [
     ['meta', { name: 'theme-color', content: '#f4f6f8' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap' }],
     ['link', { rel: 'icon', type: 'image/png', href: `${base.replace(/\/+$/, '')}/ascend/ascend-favicon.png` }],
     ['meta', { name: 'keywords', content: '昇腾, Ascend, NPU, Atlas, CANN, torch_npu, MindSpeed, vLLM-Ascend, MindIE, LLaMA-Factory, AscendC, MindStudio, 智算服务器, 大模型, 训推, 学习路径, 运维监控, Prometheus, Grafana, 算力运营, 场景价值' }],
   ],
@@ -91,14 +91,21 @@ export default defineConfig({
       next: '下一篇',
     },
     editLink: {
-      pattern: `${editPrefix}:path`,
-      text: '在 GitHub 上编辑此页',
+      pattern: `${sourcePrefix}:path`,
+      text: '查看本页源码',
     },
     lastUpdated: {
       text: '最后更新',
     },
     socialLinks: [
-      { icon: 'github', link: repo },
+      {
+        // VitePress 没有 GitCode 内置图标；用中性的代码符号，避免 github 图标配 GitCode 地址的错位
+        icon: {
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9.4 3.6 4 12l5.4 8.4 1.3-.8L5.8 12l4.9-7.6-1.3-.8Zm5.2 0-1.3.8L18.2 12l-4.9 7.6 1.3.8L20 12l-5.4-8.4Z"/></svg>',
+        },
+        link: repo,
+        ariaLabel: 'GitCode 仓库',
+      },
     ],
     sidebar: {
       '/skill/': [

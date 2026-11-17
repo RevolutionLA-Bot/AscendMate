@@ -835,12 +835,12 @@ Level 4: 共建者
 
 ## 相关文档
 
-- [学习路径总览](./index) — 回到学习路径起点
+- [学习路径总览](./) — 回到学习路径起点
 - [AI 基础认知](./ai-fundamentals) — 重新回顾基础概念
 - [昇腾生态实战](./ascend-hands-on) — 深入昇腾技术实践
-- [环境搭建 →](https://revolutionla.github.io/AscendMate/setup/) — 开始昇腾环境搭建
-- [推理部署 →](https://revolutionla.github.io/AscendMate/inference/) — 大模型推理部署指南
-- [模型微调 →](https://revolutionla.github.io/AscendMate/training/llama-factory) — LLaMA-Factory 微调指南
-- [性能调优 →](https://revolutionla.github.io/AscendMate/tools/) — 昇腾性能调优工具
+- [环境搭建 →](../setup/) — 开始昇腾环境搭建
+- [推理部署 →](../inference/) — 大模型推理部署指南
+- [模型微调 →](../training/llama-factory) — LLaMA-Factory 微调指南
+- [性能调优 →](../tools/) — 昇腾性能调优工具
 
 ---

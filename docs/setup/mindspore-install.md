@@ -99,7 +99,7 @@ print(ops.add(x, y))
 
 ## 六、MindSpore 模型迁移
 
-若要把现有模型迁到 MindSpore，参考 [MindSpore 模型迁移](https://revolutionla.github.io/AscendMate/training/mindspore-migration)。
+若要把现有模型迁到 MindSpore，参考 [MindSpore 模型迁移](../training/mindspore-migration)。
 
 ## 验证
 

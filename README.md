@@ -5,10 +5,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RevolutionLA/AscendMate">GitHub</a> ·
-  <a href="https://revolutionla.github.io/AscendMate/">在线文档站</a> ·
+  <a href="https://gitcode.com/LLLAAAAA/AscendMate">GitCode</a> ·
+  <a href="docs/index.md">文档目录</a> ·
   <a href="CONTRIBUTING.md">参与贡献</a>
 </p>
+
+---
+
+> **迁移说明（2026-11）** 本仓库主地址为 GitCode：`https://gitcode.com/LLLAAAAA/AscendMate`。
+> 原 GitHub 账号与 GitHub Pages 文档站均已停用，文档站暂未重新托管 —— 本地 `npm install && npm run docs:dev`
+> 可完整预览，`npm run docs:build` 产出纯静态站点（无外链依赖、离线可用），可托管到任意静态服务。
+> 文档内所有站内链接已改为与部署位置解耦的写法，不再指向固定域名。
 
 ---
 
@@ -35,12 +42,12 @@
 **亮点功能**。让 AI 你的得力干将——直接帮你检测环境、定位报错、生成命令、引导部署、给出调优建议。
 
 ```bash
-skills add https://github.com/RevolutionLA/ascend-assistant
+skills add https://gitcode.com/LLLAAAAA/ascend-assistant
 ```
 
 覆盖四类能力：**环境检测 + 排障 · 命令生成 · 部署引导 · 性能调优**，并与本手册深度联动。
 
-> 📖 完整说明见站内 [Ascend Assistant](https://revolutionla.github.io/AscendMate/skill/)；独立仓库为 [ascend-assistant](https://github.com/RevolutionLA/ascend-assistant)。
+> 📖 完整说明见站内 [Ascend Assistant](docs/skill/index.md)；独立仓库为 [ascend-assistant](https://gitcode.com/LLLAAAAA/ascend-assistant)。
 
 ## 🚀 快速开始
 
@@ -91,7 +98,7 @@ npm run docs:build   # 构建静态站点
 
 ## 📚 文档导航
 
-- [环境搭建](https://revolutionla.github.io/AscendMate/setup/) · [昇腾硬件](https://revolutionla.github.io/AscendMate/hardware/) · [大模型训练](https://revolutionla.github.io/AscendMate/training/) · [模型推理](https://revolutionla.github.io/AscendMate/inference/) · [算子开发](https://revolutionla.github.io/AscendMate/ops/) · [工具链](https://revolutionla.github.io/AscendMate/tools/) · [资源导航](https://revolutionla.github.io/AscendMate/resources/) · [问题定位 FAQ](https://revolutionla.github.io/AscendMate/faq/) · [学习路径](https://revolutionla.github.io/AscendMate/learning/) · [运维监控](https://revolutionla.github.io/AscendMate/monitoring/) · [场景价值](https://revolutionla.github.io/AscendMate/scenes/) · [运营管理](https://revolutionla.github.io/AscendMate/operations/) · [交付验收](https://revolutionla.github.io/AscendMate/setup/delivery-acceptance)
+- [环境搭建](docs/setup/index.md) · [昇腾硬件](docs/hardware/index.md) · [大模型训练](docs/training/index.md) · [模型推理](docs/inference/index.md) · [算子开发](docs/ops/index.md) · [工具链](docs/tools/index.md) · [资源导航](docs/resources/index.md) · [问题定位 FAQ](docs/faq/index.md) · [学习路径](docs/learning/index.md) · [运维监控](docs/monitoring/index.md) · [场景价值](docs/scenes/index.md) · [运营管理](docs/operations/index.md) · [交付验收](docs/setup/delivery-acceptance.md)
 
 ## 🤝 参与贡献
 

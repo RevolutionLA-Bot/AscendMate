@@ -172,10 +172,10 @@ description: 面向AI行业新人的体系化学习路径，从AI基础认知到
 - 昇腾硬件认知：Atlas 系列、NPU 概念
 - 软件栈全貌：CANN → PyTorch/MindSpore → MindIE/MindSpeed
 - 实战路径：
-  1. 环境搭建 → [查看 /setup/](https://revolutionla.github.io/AscendMate/setup/)
-  2. 跑通第一个推理 → [查看 /inference/](https://revolutionla.github.io/AscendMate/inference/)
-  3. 微调一个模型 → [查看 /training/llama-factory](https://revolutionla.github.io/AscendMate/training/llama-factory)
-  4. 性能调优 → [查看 /tools/](https://revolutionla.github.io/AscendMate/tools/)
+  1. 环境搭建 → [查看 /setup/](../setup/)
+  2. 跑通第一个推理 → [查看 /inference/](../inference/)
+  3. 微调一个模型 → [查看 /training/llama-factory](../training/llama-factory)
+  4. 性能调优 → [查看 /tools/](../tools/)
 - 昇腾认证：HCIA-AI / HCIP-AI 认证路径
 
 **学完你能**：
