@@ -52,28 +52,6 @@ jobs:
           NPM_CONFIG_FUND: false
         run: npm run docs:build
 
-      # 附加功能：页脚显示 GitHub traffic 统计。
-      # traffic 接口仅对 PAT(GH_STATS_TOKEN, repo 权限) 开放；拿不到就显示 –，
-      # 且整个 step 绝不因统计失败而阻断部署。
-      - name: Inject GitHub traffic stats into footer
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
-        run: |
-          getnum(){
-            api="$1"; key="$2"
-            v="$(gh api "$api" --jq ".$key" 2>/dev/null || true)"
-            case "$v" in ""|*[!0-9]*) echo "–";; *) echo "$v";; esac
-          }
-          VIEWS=$(getnum "repos/$REPO/traffic/views" "count")
-          UV=$(getnum "repos/$REPO/traffic/views" "uniques")
-          CLONES=$(getnum "repos/$REPO/traffic/clones" "count")
-          echo "views=$VIEWS uv=$UV clones=$CLONES"
-          P="${{ github.workspace }}/docs/.vitepress/dist"
-          find "$P" -name '*.html' -print0 \
-            | xargs -0 -I% sed -i "s#__VIEWS__#$VIEWS#g; s#__UV__#$UV#g; s#__CLONES__#$CLONES#g" %
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:

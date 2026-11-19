@@ -293,7 +293,7 @@ export default defineConfig({
       ],
     },
     footer: {
-      message: 'AscendMate · AscendLA · GitHub 统计（近14天）：仓库访问 <span class="site-pv">__VIEWS__</span> 次 · 独立访客 <span class="site-uv">__UV__</span> 人 · 克隆 <span class="site-clones">__CLONES__</span>',
+      message: 'AscendMate · 昇腾之家 —— 一份离线可用、可托管到任意静态服务的昇腾手册',
       copyright: '昇腾万里，让智能无所不及',
     },
   },
