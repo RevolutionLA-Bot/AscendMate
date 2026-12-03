@@ -1,9 +1,8 @@
-# ⚠️ 本工作流已失效（2026-11 迁移）
-#    1) 仓库主地址已迁至 GitCode（https://gitcode.com/LLLAAAAA/AscendMate），GitCode 不执行 .github/workflows/，
-#       因此下面的 build/deploy 不会被任何平台触发；
-#    2) 部署目标 GitHub Pages 随原 GitHub 账号注销而 404，域名 revolutionla.github.io 不再解析到本仓库。
-#    保留文件仅为记录历史链路。站点重建方案（任意静态托管 / 内网托管 / 构建产物入库）待定，
-#    确定前请勿参照本文件排查部署问题。构建本身可用：npm ci && npm run docs:build。
+# 说明（2026-12-04 更新）
+#    仓库同时维护于 GitCode（https://gitcode.com/LLLAAAAA/AscendMate）与 GitHub（https://github.com/RevolutionLA-Bot/AscendMate）。
+#    GitCode 不执行 .github/workflows/，本工作流只在 GitHub 上运行：推送到 master 时构建 VitePress 并部署到
+#    GitHub Pages（https://revolutionla-bot.github.io/AscendMate/ ；仓库已开启 Pages，以 Actions 方式构建）。
+#    本地构建：npm ci && npm run docs:build。
 # 构建 VitePress 站点并部署到 GitHub Pages
 name: Deploy VitePress site to Pages
 
