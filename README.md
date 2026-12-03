@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitcode.com/LLLAAAAA/AscendMate">GitCode</a> ·
+  <a href="https://gitcode.com/LLLAAAAA/AscendMate">GitCode</a> · <a href="https://github.com/RevolutionLA-Bot/AscendMate">GitHub</a> ·
   <a href="docs/index.md">文档目录</a> ·
   <a href="CONTRIBUTING.md">参与贡献</a>
 </p>
