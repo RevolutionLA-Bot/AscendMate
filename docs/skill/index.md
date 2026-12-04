@@ -20,7 +20,7 @@
 # 方式一：用 skill 命令（推荐）
 skills add https://gitcode.com/LLLAAAAA/ascend-assistant
 # 或
-skills install RevolutionLA/ascend-assistant
+skills install RevolutionLA-Bot/ascend-assistant
 
 # 方式二：clone 后放入你的 Agent 技能目录
 git clone https://gitcode.com/LLLAAAAA/ascend-assistant.git

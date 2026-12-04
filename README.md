@@ -5,19 +5,14 @@
 </p>
 
 <p align="center">
-  <a href="https://gitcode.com/LLLAAAAA/AscendMate">GitCode</a> · <a href="https://github.com/RevolutionLA-Bot/AscendMate">GitHub</a> ·
+  <a href="https://revolutionla-bot.github.io/AscendMate/"><b>在线文档</b></a> · <a href="https://gitcode.com/LLLAAAAA/AscendMate">GitCode</a> · <a href="https://github.com/RevolutionLA-Bot/AscendMate">GitHub</a> ·
   <a href="docs/index.md">文档目录</a> ·
   <a href="CONTRIBUTING.md">参与贡献</a>
 </p>
 
 ---
 
-> **迁移说明（2026-11）** 本仓库主地址为 GitCode：`https://gitcode.com/LLLAAAAA/AscendMate`。
-> 原 GitHub 账号与 GitHub Pages 文档站均已停用，文档站暂未重新托管 —— 本地 `npm install && npm run docs:dev`
-> 可完整预览，`npm run docs:build` 产出纯静态站点（无外链依赖、离线可用），可托管到任意静态服务。
-> 文档内所有站内链接已改为与部署位置解耦的写法，不再指向固定域名。
-
----
+> **在线文档**：<https://revolutionla-bot.github.io/AscendMate/>　本地预览 `npm install && npm run docs:dev`，`npm run docs:build` 产出纯静态站点，可托管到任意静态服务。
 
 > 面向昇腾智算服务器部署与开发的手册：环境搭建、模型微调、推理部署、算子开发的落地操作与检索入口。
 >
@@ -108,3 +103,13 @@ npm run docs:build   # 构建静态站点
 
 - 本仓库为**开源整理项目**，内容基于公开的昇腾官方文档与开源项目整理，链接指向官方与开源项目，遵循各自许可证。
 - 代码/命令请以官方最新版本与配套为准；内容会持续更新，以 GitHub 仓库最新版本为准。
+
+---
+
+## 找得到我 / Find me
+
+刘昂（RevolutionLA）—— 做本地优先的 AI 工具、开源硬件和昇腾部署。这个项目在 [GitHub](https://github.com/RevolutionLA-Bot/AscendMate) 与 [GitCode](https://gitcode.com/LLLAAAAA/AscendMate) 同步维护。
+
+[GitHub 主页](https://github.com/RevolutionLA-Bot) · [GitCode 主页](https://gitcode.com/LLLAAAAA) · [个人站](https://revolutionla-bot.github.io/) · 公众号《理工男的内心骄傲》
+
+有问题请开 Issue；想聊聊合作，欢迎邮件 [liuang0307@foxmail.com](mailto:liuang0307@foxmail.com)。
